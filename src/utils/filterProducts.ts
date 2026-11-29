@@ -8,13 +8,11 @@ export function filterProducts(
     category: string, 
     
 ): Product[] {
-    const newSearch = products.filter((product) => {
-        return product.name.toLowerCase().includes(searchQuery.toLowerCase())
-    })
-    const searchCategory = newSearch.filter((search) =>{
-        return category === 'All Categories' || search.category === category;
-    })
+    return products.filter((product) => {
+        const newSearch = product.name.toLowerCase().includes(searchQuery.trim().toLowerCase());
     
-    return searchCategory;
+        const searchCategory = category === 'All Categories' || product.category === category;
     
-}
+        return newSearch && searchCategory;
+      });
+    }

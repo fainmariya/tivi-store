@@ -295,11 +295,7 @@ img {
   font-weight: 600;
 }
 
-.catalog-filter.active {
-  background-color: var(--color-accent);
-  border-color: var(--color-accent);
-  color: #fff;
-}
+
 .catalog-empty {
   grid-column: 1 / -1;
   padding: 64px 20px;
