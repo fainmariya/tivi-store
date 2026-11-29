@@ -50,8 +50,8 @@ if (filtersContainer) {
   });
 
 button.classList.add('active');
-        if (searchInput && catalogGrid) {
-            const searchVal = searchInput.value;
+        if (catalogGrid) {
+            const searchVal = searchInput?.value?? '';
             const filteredProducts = filterProducts(
                 products,
                 searchVal, 
