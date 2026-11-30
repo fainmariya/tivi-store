@@ -1,3 +1,4 @@
+import '../../style.css';
 import './cart.css';
 import { createHeader } from '../../components/Header';
 import { cartService } from '../../services/cart';
