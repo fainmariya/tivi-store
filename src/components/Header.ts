@@ -6,7 +6,7 @@ export function createHeader(): HTMLElement {
 
   const logo = document.createElement("a");
   logo.classList.add("site-header__logo");
-  logo.href = "/index.html";
+  logo.href = "./index.html";
   logo.textContent = "TIVI";
 
   const nav = document.createElement("nav");
@@ -14,8 +14,8 @@ export function createHeader(): HTMLElement {
   nav.setAttribute("aria-label", "Main navigation");
 
   const navigationItems = [
-    { label: "About Us", href: "/index.html" },
-    { label: "Catalog", href: "/catalog.html" },
+    { label: "About Us", href: "./index.html" },
+    { label: "Catalog", href: "./catalog.html" },
   ];
 
   navigationItems.forEach((item) => {

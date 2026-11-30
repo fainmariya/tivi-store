@@ -2,6 +2,7 @@ import { defineConfig } from 'vitest/config';
 import { fileURLToPath } from 'node:url';
 
 export default defineConfig({
+  base: '/tivi-store/',
   build: {
     rollupOptions: {
       input: {
