@@ -1,30 +1,31 @@
-# Сдача проекта (Командный проект и интервью)
+## Submission: mrGolbya (Golbya Pavel)
 
-## Участники команды
-* **Мой GitHub / имя:** [@mrGolbya](https://github.com/mrGolbya) / Golbya Pavel
-* **GitHub / имя напарника:** [@fainmariya](https://github.com/fainmariya) / Fain Mariya
+### Team members
+- **Me:** [@mrGolbya](https://github.com/mrGolbya) / Golbya Pavel
+- **Teammate:** [@fainmariya](https://github.com/fainmariya) / Fain Mariya
 
-## О проекте
-**TIVI Store** — интернет-магазин высококачественных средств по уходу за волосами,
-систем укладки и профессиональных аксессуаров для волос.
-Красивые волосы начинаются с внимательного ухода — магазин помогает подобрать
-тщательно отобранные товары для ежедневного ухода и уверенности в себе.
+### About the project
+**TIVI Store** is an online store offering high-quality hair care products,
+styling systems, and professional hair accessories.
+Beautiful hair starts with thoughtful care — the store helps you find
+carefully selected products for everyday care and confidence.
 
-**Что делает приложение:** каталог товаров с фильтрацией и поиском, карточки товаров,
-корзина с сохранением в `localStorage` и синхронизацией счётчика товаров в шапке сайта.
+**What the app does:** a product catalog with filtering and search, product cards,
+and a shopping cart persisted in `localStorage` with the item counter in the header
+kept in sync.
 
-## Распределение задач
+**Stack:** HTML, CSS, TypeScript, Vite.
 
-* **Мария (fainmariya):** организация работы с задачами на доске (GitHub Projects), главная страница, каталог, фильтрация и поиск товаров.
+### Me Task
+  - initial project setup and deployment;
+  - working with Git branches, creating pull requests, and managing tasks on the board.
+  - all cart functionality — the `CartService` class and its integration
+    with the catalog and the site header;
+  - persisting the cart in `localStorage`, syncing the counter via `subscribe`/`notify`.
+  - active participation in code reviews, testing, and team task discussions;
 
-* **Я (mrGolbya):**
-  - первоначальная настройка проекта и деплой;
-  - вся функциональность корзины — класс `CartService` и его интеграция
-    с каталогом и шапкой сайта;
-  - сохранение корзины в `localStorage`, синхронизация счётчика через `subscribe`/`notify`.
-
-## Ссылки
-* **Деплой:** [TIVI Store](https://fainmariya.github.io/tivi-store)
-* **Репозиторий:** [tivi-store](https://github.com/fainmariya/tivi-store)
-* **Доска задач:** [GitHub Projects](https://github.com/users/fainmariya/projects/8)
-* **Видео-интервью (в роли кандидата):** [Google Drive]()
+### Links
+- **Deploy:** [TIVI Store](https://fainmariya.github.io/tivi-store)
+- **Repository:** [tivi-store](https://github.com/fainmariya/tivi-store)
+- **Task board:** [GitHub Projects](https://github.com/users/fainmariya/projects/8)
+- **Interview video (as a candidate):** [Google Drive](<VIDEO_URL>)
