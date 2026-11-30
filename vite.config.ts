@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig } from 'vitest/config';
 import { fileURLToPath } from 'node:url';
 
 export default defineConfig({
@@ -11,5 +11,8 @@ export default defineConfig({
         catalog: fileURLToPath(new URL('./catalog.html', import.meta.url)),
       },
     },
+  },
+  test: {
+    environment: 'jsdom',
   },
 });
