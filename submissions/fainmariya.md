@@ -34,4 +34,4 @@ Each team member worked in separate feature branches and created Pull Requests f
 - **Repository:** https://github.com/fainmariya/tivi-store
 - **GitHub Projects:** https://github.com/users/fainmariya/projects/8/views/1
 - **Deployment:** https://fainmariya.github.io/tivi-store/
-- **Interview Recording (Candidate — fainmariya):** [Add video URL]
+- **Interview Recording (Candidate — fainmariya):** [Watch my interview on YouTube](https://youtu.be/KIfOckHhwBE)
