@@ -50,5 +50,15 @@ import type { Product } from '../types/product';
     test('находит товар по части названия', () => {
         const result = filterProducts(testProducts, "Hair", "All Categories");
         expect(result).toEqual([testProducts[1]])
-      })
+      });
+    test('игнорировать пробелы в поисковом запросе', () => {
+        const result = filterProducts(testProducts, '  Hair', 'All Categories');
+        expect(result).toEqual([testProducts[1]])
+    });
+    test('не изменяет исходный массив', () => {
+        const reserv = structuredClone(testProducts);
+        filterProducts(testProducts, 'Hair', 'All Categories');
+        expect(testProducts).toEqual(reserv);
+    })
+      
 })
